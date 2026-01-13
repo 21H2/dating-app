@@ -217,7 +217,7 @@ jobs:
         run: pnpm queue build
 
       - name: Upload backend artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: backend-dist
           path: |
@@ -267,7 +267,7 @@ jobs:
           NODE_ENV: production
 
       - name: Upload Next.js build
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: nextjs-build
           path: apps/nextjs/.next
@@ -348,7 +348,7 @@ jobs:
             --stacktrace
 
       - name: Upload Android APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: android-apk
           path: apps/mobile-frontend/android/app/build/outputs/apk/release/*.apk
